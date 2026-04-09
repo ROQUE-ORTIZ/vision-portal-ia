@@ -1,0 +1,37 @@
+name: mi_primera_app
+description: "Portal IA - Identificador Universal de Objetos"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  
+  # --- INTERFAZ Y MAPAS ---
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+  image_picker: ^1.1.2
+
+  # --- IA (Versiones Sincronizadas) ---
+  # Bajamos commons a 0.6.1 para que sea compatible con el labeler
+  google_mlkit_image_labeling: ^0.10.0
+  google_mlkit_commons: ^0.6.1
+
+  # --- UTILIDADES ---
+  geolocator: ^13.0.1
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/puerta_cerrada.jpeg
+    - assets/escaneo.jpeg
